@@ -1,0 +1,27 @@
+# Gradle
+build
+.gradle
+.gradle-dist
+gradle-8.10-bin.zip
+*.jar
+*.zip
+
+# IntelliJ / Eclipse
+.idea
+*.iml
+*.ipr
+*.iws
+out
+bin
+.settings
+.classpath
+.project
+.metadata
+
+# Run directories
+run
+run-server
+run-data
+
+# Secrets
+secrets.properties

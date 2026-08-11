@@ -1,0 +1,22 @@
+﻿{
+    "type":  "create:item_application",
+    "ingredients":  [
+                        {
+                            "item":  "create_connected:empty_fan_catalyst"
+                        },
+                        {
+                            "item":  "create:blaze_cake"
+                        }
+                    ],
+    "results":  [
+                    {
+                        "id":  "create_connected:fan_seething_catalyst"
+                    }
+                ],
+    "neoforge:conditions":  [
+                                {
+                                    "type":  "neoforge:mod_loaded",
+                                    "modid":  "dndesires"
+                                }
+                            ]
+}
